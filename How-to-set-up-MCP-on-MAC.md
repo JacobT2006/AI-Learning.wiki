@@ -30,7 +30,7 @@ Next, install your choice Application links listed here. -> [^More]
 
 Open Docker and enable MCP. If it is not enabled by default, activate it in settings.
 
-![Docker Reference MCP]()
+![Docker Reference MCP](https://github.com/JacobT2006/MCP-setup/blob/main/Assets/dockerReferenceMCP.png)
 
 ### 4. Connect LLM Application to Docker
 
@@ -43,7 +43,7 @@ Go to **Clients** under **MCP Toolkits** and connect the desired application to 
 Next within Docker go to catalog an choose MCP servers to run.
 > **Important:** If your LLM application is open when adding new MCP server quit and reopen app.
 
-![Docker Reference Servers](Assets/dockerReferenceServers.png)
+![Docker Reference Servers](https://github.com/JacobT2006/MCP-setup/blob/main/Assets/dockerReferenceServers.png)
 
 ## Tips
 ### - Keep Docker running in the background.
