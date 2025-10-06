@@ -1,4 +1,5 @@
-## Welcome to the MCP-setup wiki!
+<br>
+Welcome to the MCP-setup wiki!
 
 # Introduction
 
