@@ -2,5 +2,5 @@
 
 ## 🏠 Overview
 - [[Home]]
-- [[What is MCP?]]
+- [[How to set up MCP on MAC]]
 - [[Getting Started]]
