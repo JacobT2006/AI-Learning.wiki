@@ -9,19 +9,19 @@ This space provides clear, organized documentation to help you understand, set u
 
 This wiki is organized to guide you from basic concepts to full server implementations:
 
-- 🔍 Learn What MCP Is
+<span style="font-size: larger;">🔍 Learn What MCP Is</span>
 
 An overview of the Model Control Protocol, its purpose, and where it fits in modern systems.
 
-- ⚙️ Understand How MCP Servers Work
+<span style="font-size: larger;">⚙️ Understand How MCP Servers Work</span>
 
 Explore how MCP servers handle communication, manage models, and respond to control messages.
 
-- 🚀 Set Up and Run Your Own MCP Server
+<span style="font-size: larger;">🚀 Set Up and Run Your Own MCP Server</span>
 
 Step-by-step instructions to get an MCP server running, from tools and setup to real-world integration.
 
-- 🧰 Developer Resources
+<span style="font-size: larger;">🧰 Developer Resources</span>
 
 Message formats, API usage, and common command structures to help you build with MCP.
 
