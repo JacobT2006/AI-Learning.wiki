@@ -2,4 +2,4 @@
 
 # Introduction
 
-[Link To Setup](/README.md)
+[Link To Setup](README.md)
