@@ -29,7 +29,7 @@ Message formats, API usage, and common command structures to help you build with
 
 # Where to Go Next
 
-## 👉 [[How to do MCP server on MAC]]
+## 👉 [[How setup MCP server on MAC]]
 Get your environment ready to run an MCP server.
 
 ## 👉 [[MCP Servers]]
