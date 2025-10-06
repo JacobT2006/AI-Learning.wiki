@@ -8,4 +8,3 @@ MCP makes it easier for developers to connect different parts of a system, contr
 
 Whether you're running simulations, automating tasks, or using live data to make decisions, MCP helps keep everything working smoothly and efficiently.
 
-[Link To Setup](https://github.com/JacobT2006/MCP-setup)
