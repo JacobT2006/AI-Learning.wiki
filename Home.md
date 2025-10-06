@@ -1,7 +1,4 @@
-<br>
-Welcome to the MCP-setup wiki!
-
-# Introduction
+# Welcome to the MCP-setup wiki!
 
 The Model Control Protocol (MCP) is a simple and flexible way for different systems to talk to models — like simulations or automated tools — and control what they do. It helps send and receive commands or data without needing everything to be built the same way or run on the same platform.
 
