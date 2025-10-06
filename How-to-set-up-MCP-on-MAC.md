@@ -20,7 +20,7 @@ Alternatively, install through Homebrew:
 
 ### 2. Install a Large Language Model (LLM) Application
 
-Next, install your choice Application links listed here. -> [^More]
+Next, install your choice Application links listed below.
 
 ```
   brew install --cask claude 
@@ -53,10 +53,3 @@ Next within Docker go to catalog an choose MCP servers to run.
 
 ## Summary
 This guide helps you set up a local AI tool using MCP on your Mac. You install Docker and an app like Claude Desktop, turn on MCP in Docker, and connect them so they can work together. Once it’s set up, the AI runs on your computer instead of the cloud, which can be faster, more private, or just more fun to mess around with. It’s a pretty straightforward setup once you have everything installed.
-
-
-[^More]: Applications to use.<br>
-        -[Claude Desktop](https://claude.ai/download)<br>
-        -[LM Studio](https://lmstudio.ai)<br>
-        -[GPT4All](https://www.nomic.ai/gpt4all)<br>
-        -[Ollama](https://ollama.com/download)<br>
