@@ -20,7 +20,14 @@ Alternatively, install through Homebrew:
 
 ### 2. Install a Large Language Model (LLM) Application
 
-Next, install your choice Application links listed below.
+Next, install your choice Application links listed below.<br>
+
+-[Claude Desktop](https://claude.ai/download)<br>
+-[LM Studio](https://lmstudio.ai)<br>
+-[GPT4All](https://www.nomic.ai/gpt4all)<br>
+-[Ollama](https://ollama.com/download)<br>
+
+What I used through homebrew:
 
 ```
   brew install --cask claude 
