@@ -2,4 +2,6 @@
 
 # Introduction
 
-[Link To Setup](MCP-setup/README.md)
+
+
+[Link To Setup](https://github.com/JacobT2006/MCP-setup)
