@@ -9,38 +9,55 @@ This basic MCP server will allow limited access to your local files based on giv
 
 #### MacOS
 
-
 ```
 {
-	"mcpServers": {
-		"filesystem": { 
-			"command": "npx", 
-			"args": [ 
-					"-y", 
-					"@modelcontextprotocol/server-filesystem", 
-					"/Users/username/Desktop", 
-					"/Users/username/Downloads" 
-			] 
-		} 
-	} 
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/username/Desktop",
+        "/Users/username/Downloads"
+      ]
+    }
+  }
 }
 ```
 
 #### Windows
 
 ```
-{ 
-        "mcpServers": { 
-                "filesystem": { 
-                        "command": "npx", 
-			"args": [ 
-				"-y", 
-				"@modelcontextprotocol/server-filesystem", 
-				"C:\\Users\\username\\Desktop", 
-				"C:\\Users\\username\\Downloads" 
-			] 
-		} 
-	} 
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\Users\\username\\Desktop",
+        "C:\\Users\\username\\Downloads"
+      ]
+    }
+  }
 }
 ```
-***
+
+## Git
+
+Another common one to do is git which adds access for llm to push, pull, etc. from Github. 
+
+#### MacOS and Windows
+
+```
+{
+  "mcp": {
+    "servers": {
+      "git": {
+        "command": "uvx",
+        "args": ["mcp-server-git"]
+      }
+    }
+  }
+}
+```
