@@ -27,10 +27,3 @@ Message formats, API usage, and common command structures to help you build with
 
 ***
 
-# Where to Go Next
-
-## 👉 [[How to set up MCP on MAC]]
-Get your environment ready to run an MCP server.
-
-## 👉 [[MCP Servers]]
-A beginner-friendly explanation of the protocol and why it's useful.
