@@ -1,0 +1,1 @@
+In this section I will provide the how to for adding the Obsidian MCP server to Claude desktop.
