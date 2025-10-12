@@ -5,7 +5,7 @@ This MCP server allows the model to read, search, and update notes within specif
 
 ```
 {
-  "mcpservers": {
+  "mcpServers": {
     "obsidian": {
       "type": "filesystem",
       "name": "Obsidian MCP Server",
