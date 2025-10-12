@@ -1,4 +1,3 @@
-# 🏠 Menu
 ## [[Home]]
 ## &nbsp;&nbsp;&nbsp;-> [[MCP Servers]]
 ## &nbsp;&nbsp;&nbsp;-> [[How to: Mac w/ Docker]]
