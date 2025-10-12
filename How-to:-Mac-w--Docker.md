@@ -14,7 +14,7 @@ First, install [Docker Desktop App](https://docs.docker.com/desktop/setup/instal
 
 Alternatively, install through Homebrew: 
 
-```
+```bash
   brew install --cask docker
 ```
 
@@ -29,7 +29,7 @@ Next, install your choice Application links listed below.<br>
 
 What I used through homebrew:
 
-```
+```bash
   brew install --cask claude 
 ```
 
@@ -52,16 +52,95 @@ Next within Docker go to catalog an choose MCP servers to run.
 
 ![Docker Reference Servers](https://github.com/JacobT2006/MCP-setup/blob/main/Assets/dockerReferenceServers.png)
 
-## Tips
-### - Keep Docker running in the background.
-### - Keep both the applications up to date.
-### - This for sure works on macOS Tahoe on sillicon
-### - Ensure your computer has the right hardware to run these applications.
+### Tips
+#### - Keep Docker running in the background.
+#### - Keep both the applications up to date.
+#### - This for sure works on macOS Tahoe on sillicon
+#### - Ensure your computer has the right hardware to run these applications.
 
-## Summary
+### Summary
 This guide helps you set up a local AI tool using MCP on your Mac. You install Docker and an app like Claude Desktop, turn on MCP in Docker, and connect them so they can work together. Once it’s set up, the AI runs on your computer instead of the cloud, which can be faster, more private, or just more fun to mess around with. It’s a pretty straightforward setup once you have everything installed.
 
-
+***
 
 # Setting Up a Local MCP Environment with Gemini CLI and Docker Desktop on Mac
 
+This section is to utilize docker and the MCP tool kit along with Gemini CLI. (Assumes you have docker already if not follow steps above)
+
+## Setup Instructions
+
+### 1. Quick Install of Gemini CLI
+
+#### Run instantly with npx
+
+Using npx (no installation required)
+
+```bash
+  npx https://github.com/google-gemini/gemini-cli
+```
+
+#### Install globally with npm
+
+```bash
+  npm install -g @google/gemini-cli
+```
+
+#### Install globally with Homebrew (macOS/Linux)
+
+```bash
+  brew install gemini-cli
+```
+
+#### System Requirements
+
+- Node.js version 20 or higher
+- macOS, Linux, or Windows
+
+### 2. Quick run 
+
+Complete a quick run to ensure everything is running properly with no issues.
+
+```bash
+  gemini
+```
+
+### 3. Enable Docker MCP Toolkit
+
+```bash
+  nano ~/.gemini/settings.json
+```
+
+Input what is listed below.
+
+```
+{
+  "theme": "Default",
+  "selectedAuthType": "oauth-personal",
+  "mcpServers": {
+    "MCP_DOCKER": {
+      "command": "docker",
+      "args": ["mcp", "gateway", "run"],
+      "env": {}
+    }
+  }
+}
+```
+
+### 4. Check everything is running
+
+Once again call gemini
+
+```bash
+  gemini
+```
+
+Then check that with docker running the MCP servers are working.
+
+```
+/mcp
+```
+
+Lastly ask the model to check the connection by saying ```"List of all running containers on my system"```.
+
+### Summary
+This guide helps you set up a local AI environment using MCP (Model Context Protocol) and Gemini CLI on your Mac. You’ll install Docker and Gemini CLI, enable MCP inside Docker, and connect the two so they can communicate.Once everything is configured, Gemini runs locally through the MCP servers instead of relying on the cloud. This setup can be faster, more private, and a lot of fun if you like experimenting with local AI tools.
