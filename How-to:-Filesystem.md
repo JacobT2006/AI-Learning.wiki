@@ -1,6 +1,6 @@
 In this section I will provide the how to for adding the FileSystem MCP server to Claude desktop
 
-This basic MCP server will allow limited access to your local files based on given you will add this to the MCP.json file that is provided unless you use docker to manage your MCP servers. 
+The Filesystem MCP server provides limited and controlled access to your local file system. It allows the model to read or write files only within explicitly defined directories. You can configure its permissions and root paths in the provided MCP.json file, or alternatively, you can manage it using Docker for containerized isolation and security.
 
 ![lmstudiojson](https://github.com/JacobT2006/MCP-setup/blob/main/Assets/lmstudiojson.png)
 
