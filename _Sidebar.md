@@ -4,3 +4,5 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👉 [[How to: Filesystem]]
 ### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👉 [[How to: Git]]
 ### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👉 [[How to: Obsidian]]
+### &nbsp;&nbsp;&nbsp;👉 [[Local AI]]
+### &nbsp;&nbsp;&nbsp;👉 [[How to:]]
