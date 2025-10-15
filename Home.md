@@ -1,8 +1,6 @@
 # Welcome to the AI Learning wiki!
 
-Welcome to the Wiki.
-
-This space provides clear, organized documentation to help you understand, set up, and work with MCP servers — whether you're just getting started or looking to integrate MCP into a larger system.
+This space provides clear, organized documentation to help you understand, set up, and work with MCP servers — whether you're just getting started or looking to integrate MCP into a larger system. (More to be updated)
 
 ***
 # What’s in this Wiki?
